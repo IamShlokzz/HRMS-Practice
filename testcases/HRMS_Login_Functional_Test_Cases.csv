@@ -1,0 +1,13 @@
+﻿SN,Module,Test Scenario,Manual,Automation,Status
+1,Authentication,Verify a user can successfully log in using valid registered email and password and is redirected to the appropriate dashboard,Yes,Yes,Not Run
+,,Verify login fails with an appropriate error message when a valid registered email is entered with an incorrect password,Yes,Yes,Not Run
+,,Verify login fails with an appropriate error message when an unregistered email is entered,Yes,Yes,Not Run
+,,Verify the login form displays required-field validation when both Email and Password fields are left empty,Yes,Yes,Not Run
+,,Verify the login form displays required-field validation when the Email field is left empty and Password is entered,Yes,Yes,Not Run
+,,Verify the login form displays required-field validation when the Password field is left empty and Email is entered,Yes,Yes,Not Run
+,,Verify the login form rejects an email address with an invalid format,Yes,Yes,Not Run
+,,Verify the login form submits successfully when the user presses the Enter key after entering valid credentials,Yes,Yes,Not Run
+,,Verify the password field masks entered characters by default,Yes,Yes,Not Run
+,,Verify clicking the Show/Hide Password option toggles password visibility correctly,Yes,Yes,Not Run
+,,Verify clicking the Login button multiple times does not trigger duplicate authentication requests,Yes,Yes,Not Run
+,,Verify the login page displays an appropriate error message when authentication fails due to invalid credentials,Yes,Yes,Not Run
